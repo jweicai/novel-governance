@@ -1,0 +1,63 @@
+{
+  "chapters_dir": "正文",
+  "trackers_dir": "追踪",
+  "required_trackers_on_chapter_change": [
+    "追踪/角色状态.md"
+  ],
+  "require_any_tracker_on_chapter_change": true,
+  "tracker_check_severity": "warn",
+  "min_chars": 2200,
+  "max_chars": 4500,
+  "max_paragraph_chars": 260,
+  "max_dialogue_tags_per_chapter": 6,
+  "dialogue_tag_patterns": [
+    "说道",
+    "问道",
+    "冷笑道",
+    "笑道",
+    "怒道",
+    "低声道",
+    "沉声道"
+  ],
+  "banned_punctuation": [
+    "——",
+    "—",
+    "--",
+    "……"
+  ],
+  "banned_phrases": [
+    "眼中闪过一丝",
+    "嘴角勾起一抹",
+    "深吸一口气",
+    "瞳孔微缩",
+    "心头一震",
+    "语气毫无波澜",
+    "这一刻终于明白",
+    "他不知道的是",
+    "她不知道的是",
+    "带着一丝",
+    "声音不大，却带着"
+  ],
+  "banned_regexes": [
+    {
+      "name": "不是A而是B套话",
+      "pattern": "不是[^，。！？\\n]{1,18}[，,]?\\s*而是"
+    },
+    {
+      "name": "直白心理总结旁白",
+      "pattern": "[他她]清楚地?(?:知道|意识到)|[他她](?:知道|意识到)[，,]"
+    }
+  ],
+  "banned_words": [
+    "不由得",
+    "缓缓",
+    "微微",
+    "轻轻",
+    "淡淡",
+    "仿佛",
+    "犹如",
+    "宛若"
+  ],
+  "banned_words_severity": "error",
+  "allowlist_patterns": []
+}

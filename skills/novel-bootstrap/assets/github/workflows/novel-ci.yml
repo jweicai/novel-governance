@@ -1,0 +1,28 @@
+name: Novel Editorial CI
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  editorial-checks:
+    name: Style Linter & Task Governance Lock
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run deterministic style & tracker linter on changed chapters
+        run: |
+          python3 scripts/lint_novel.py --base "origin/${{ github.base_ref }}"
+
+      - name: Run editorial task state-machine & write/review separation lock
+        run: |
+          python3 scripts/manage_novel_tasks.py --check

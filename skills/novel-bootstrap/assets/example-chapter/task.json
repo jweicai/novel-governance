@@ -1,0 +1,44 @@
+{
+  "id": "{{TASK_PREFIX}}-001",
+  "title": "第001章（示例章节任务卡）",
+  "phase": "第一卷",
+  "status": "待开始",
+  "risk_tier": "L2",
+  "branch": "chapter/001-opening",
+  "chapter_file": "正文/第001章_开篇.md",
+  "owner": "",
+  "author": "",
+  "reviewer": "",
+  "pr_url": "",
+  "merge_commit": "",
+  "human_approved_by": "",
+  "baseline_imported": false,
+  "updated_at": "YYYY-MM-DD",
+  "dependencies": [],
+  "parent_id": "",
+  "required_children": [],
+  "change_boundary": "assistant 写 brief.md 与 追踪/；author 仅写 chapter/001-opening 分支上的 正文/第001章_开篇.md；editor 仅写 review.md 与 review_receipt.json",
+  "scope": "按第001章细纲完成开篇撰稿、去 AI 味硬校验、独立责编审稿、台账同步与 PR 合入。",
+  "acceptance": [
+    "assistant 已产出 tasks/{{TASK_PREFIX}}-001/brief.md",
+    "author 在独立分支完成正文且 lint_novel.py 零 ERROR",
+    "editor 独立审稿产出 review.md 与 PASS 裁决（p0_count == 0，reviewer != author）",
+    "assistant 已同步更新 追踪/ 伏笔、时间线与角色状态",
+    "PR 经 GitHub Actions CI 全绿后合入 main"
+  ],
+  "artifacts": [
+    "tasks/{{TASK_PREFIX}}-001/brief.md",
+    "正文/第001章_开篇.md",
+    "tasks/{{TASK_PREFIX}}-001/review.md",
+    "tasks/{{TASK_PREFIX}}-001/review_receipt.json",
+    "tasks/{{TASK_PREFIX}}-001/sync_receipt.json"
+  ],
+  "inputs": [
+    "00-创作总控.md"
+  ],
+  "evidence": [],
+  "blocker": "",
+  "verified_at": "",
+  "review_note": "",
+  "next_action": "请主编用 /swarm 拉起 assistant 打包写前资料包 brief.md"
+}

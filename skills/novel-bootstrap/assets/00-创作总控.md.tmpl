@@ -1,0 +1,30 @@
+# 《{{BOOK_TITLE}}》创作总控（当前态快照）
+
+> **防膨胀约定**：本文件只保留**当前卷与最近动态快照**（建议 ≤ 200 行）。已完结卷的详细里程碑按卷/按月滚存至 `logs/YYYY-MM.md`，临时草稿或参考切片放 `.artifacts/`。
+
+## 1. 全书目标与当前定位
+
+- **创作目标**：{{GOAL}}
+- **当前卷**：第一卷
+- **最新已合入 `main` 章节**：待更新
+- **下一推进章节**：见 [tasks/README.md](tasks/README.md)（由 `python3 scripts/manage_novel_tasks.py` 自动生成）
+
+## 2. 编辑部班子与生效铁律
+
+1. **分支与 PR 铁律**：严禁直接在 `main` 写正文或裸推 `main`；所有章节与设定修改必须走独立分支、过确定性硬校验、经独立 Review 后通过 PR 合入。
+2. **写审分离**：作者（`novel-author`）不得自审自批；责编（`novel-editor`）只输出带行号的 `review.md` 与 `PASS / REQUEST_CHANGES`，不代写正文。
+3. **L1 / L2 / L3 合并权限**：
+   - **L1（资料包/细纲草稿/错字微调）**：校验通过后流转/合并；
+   - **L2（单章正文 + `追踪/` 同步）**：走 `chapter/NNN-slug` 分支 + `lint_novel.py` 零 ERROR + 责编独立 `PASS`（`p0_count == 0`）+ 助手同步 `追踪/` + PR CI 全绿 → **主编可直接合并进 `main`**；
+   - **L3（改总纲/卷纲/核心设定/角色命运/回改已合入旧章）**：必须附 `change-plan.md` 并开 PR，**强制卡人类总编显式审批合并**。
+4. **日常 `/swarm` 派单口令**：
+   > `/swarm` 作为主编，按 `novel-governance` 推进下一章：先拉 `assistant` 打包 `brief.md`，切章节分支拉 `author` 撰稿并过 `lint_novel.py`，拉 `editor` 独立审稿返修至 `PASS`，再由 `assistant` 同步 `追踪/`、开 PR 等 CI 全绿后按 L2 规则合并 `main`。
+
+## 3. 核心入口索引
+
+- 全局创作看板：[tasks/README.md](tasks/README.md)
+- 班子边界与回报契约：[tasks/scheduling.json](tasks/scheduling.json)
+- 文风硬校验配置：[tasks/style-lint.json](tasks/style-lint.json)
+- 助手写前资料包模板：[tasks/写前资料包模板.md](tasks/写前资料包模板.md)
+- 责编审稿报告模板：[tasks/责编审稿报告模板.md](tasks/责编审稿报告模板.md)
+- L3 变更评估模板：[tasks/L3高风险变更评估模板.md](tasks/L3高风险变更评估模板.md)

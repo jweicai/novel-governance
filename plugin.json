@@ -1,0 +1,13 @@
+{
+  "name": "novel-governance",
+  "displayName": "小说编辑部协同写作与审稿制",
+  "version": "1.0.0",
+  "description": "像写代码做 Code Review 一样写长篇小说：参考主管–员工任务制，原生适配 Antigravity /swarm 可见协作面板，提供主编（chief-editor）、助手（novel-assistant）、作者（novel-author）、责编（novel-editor）四角色 Skill、Git 分支与 PR Review 合入 main 铁律、去 AI 味确定性 Linter 与反口头完成状态机。",
+  "homepage": "https://github.com/jweicai/novel-governance",
+  "repository": "https://github.com/jweicai/novel-governance.git",
+  "suggestedPrompts": [
+    "用小说编辑部协同写作制帮我初始化本书的团队流程、任务看板与文风 CI Linter",
+    "/swarm 作为主编，请推进下一章创作：先拉助手打包写前资料包，再拉作者在章节分支撰稿，再拉责编独立 Review，通过后同步追踪并提 PR",
+    "作为责编，对当前章节分支做独立审稿，输出带行号的 review.md 与 review_receipt.json"
+  ]
+}

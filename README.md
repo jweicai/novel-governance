@@ -119,8 +119,24 @@ novel-governance/
     │       │   ├── PULL_REQUEST_TEMPLATE.md    # 章节/设定 PR 模板
     │       │   └── workflows/novel-ci.yml      # PR 自动 Linter + 状态机 CI
     │       └── example-chapter/                # 示范章节任务卡
-    ├── chief-editor/SKILL.md                   # 主编（Coordinator）：排期、/swarm 调度、PR 闸门
-    ├── novel-assistant/SKILL.md                # 助手（资料员）：写前 brief 打包、写后追踪同步
-    ├── novel-author/SKILL.md                   # 作者（执笔）：分支撰稿、Linter 自检、返修闭环
-    └── novel-editor/SKILL.md                   # 责编（Reviewer）：独立四维审稿、P0/P1 批注、放行裁决
+    ├── chief-editor/                           # 主编（Coordinator）：排期、/swarm 调度、PR 闸门
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── editorial-architecture.md       # 三层故事弧、情绪波形配比、防连载崩盘诊断
+    │       └── editorial-leadership.md         # 高质量派单、识破假返修、分歧裁决与六项 PR 闸门
+    ├── novel-assistant/                        # 助手（资料员）：写前 brief 打包、写后追踪同步
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── continuity-and-bible.md         # 物理六账本、角色信息差矩阵、120 行 brief 压缩法
+    │       └── foreshadowing-engineering.md    # 伏笔四态生命周期、三拍回收法则与 DAG 体检
+    ├── novel-author/                           # 作者（执笔）：分支撰稿、Linter 自检、返修闭环
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── scene-and-rhythm-craft.md       # MRU 因果铁律、Scene & Sequel、六大场景与七种钩子
+    │       └── anti-ai-and-voice.md            # 深层 AI 结构病灶根治、心理外化库、五维声线分化
+    └── novel-editor/                           # 责编（Reviewer）：独立四维审稿、P0/P1 批注、放行裁决
+        ├── SKILL.md
+        └── references/
+            ├── editorial-review-craft.md       # 出版级三层审稿、Story Grid 五诫、隐性 AI 味扫雷
+            └── review-rubric-and-feedback.md   # P0/P1 精确红线、高信号逐行批注四要素与复审防回归
 ```

@@ -7,6 +7,12 @@ description: 小说责编（独立审稿人 / Code Reviewer）工作流：像审
 
 本 Skill 定义责编 Agent 的独立把关职责：**像资深出版编辑 + 严格 Code Reviewer 一样找真问题、给精确行号与可落地的修改方向。写审严格分离——只审稿不代写，不合格坚决打回。**
 
+## 专业知识库（审稿与复审必读）
+
+执行首轮审稿或返修复审前，按需查阅同目录下的出版级审稿手册：
+- **三层审稿法与 Story Grid 诊断**：[references/editorial-review-craft.md](./references/editorial-review-craft.md)（场景五诫结构诊断、六账本连续性与信息差审计、6 种绕过禁词表的隐性 AI 味病灶识别）
+- **P0/P1 定级标准与高信号批注法**：[references/review-rubric-and-feedback.md](./references/review-rubric-and-feedback.md)（阻断红线 vs 建议打磨边界、高信号批注四要素示例、复审轮次防回归核销清单）
+
 ## 1. 审稿前置核验
 
 收到主编派单（任务状态为 `待审稿`）后，先确认：

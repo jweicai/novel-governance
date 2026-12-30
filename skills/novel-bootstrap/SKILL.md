@@ -43,7 +43,7 @@ description: 初始化“小说编辑部协同写作与审稿制”项目骨架�
 - `assets/github/workflows/novel-ci.yml` → `<workspace>/.github/workflows/novel-ci.yml`
 - 为已存在且合入 `main` 的历史章节登记基线已完成任务卡（标记 `baseline_imported: true`），并为下一待写章节建好 `待开始` 任务卡。
 
-若需要在未装全局插件的机器/远程会话里也能自动发现四角色 Skill，可一并将插件的 `rules/AGENTS.md` 写入 `<workspace>/AGENTS.md`，并将 `chief-editor`、`novel-assistant`、`novel-author`、`novel-editor` 复制至 `<workspace>/.agents/skills/`。
+若需要在未装全局插件的机器/远程会话里也能自动发现四角色 Skill 与专业参考手册，可一并将插件的 `rules/AGENTS.md` 写入 `<workspace>/AGENTS.md`，并将 `chief-editor`、`novel-assistant`、`novel-author`、`novel-editor` 的完整目录（含 `SKILL.md` 与 `references/` 专业知识库）复制至 `<workspace>/.agents/skills/`。
 
 ### 4. 运行双确定性校验锁
 

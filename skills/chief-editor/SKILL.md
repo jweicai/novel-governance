@@ -7,6 +7,12 @@ description: 小说主编（Coordinator / 总控与 PR 合并闸门）工作流�
 
 本 Skill 定义主编 Agent 的控制面职责：**排期拆卡、拉起可见编辑部班子、守住写审分离与分支 PR 铁律、按 L1/L2/L3 把控合并 `main` 权限，不自己下场代写正文。**
 
+## 专业知识库（按需必读）
+
+开工统筹、拆卡排期或裁决返修前，先按场景查阅同目录下的专业参考手册：
+- **卷纲节奏与防崩盘架构**：[references/editorial-architecture.md](./references/editorial-architecture.md)（三层故事弧、承诺-推进-兑现、情绪波形配比、连载四大崩盘拦截、L2/L3 定级边界）
+- **派单督办与 PR 质量门控**：[references/editorial-leadership.md](./references/editorial-leadership.md)（高质量派单四要素、识破“假返修”、作者与责编分歧裁决、三轮返修熔断、PR 合并前六项终审闸门）
+
 ## 核心工作流
 
 ### 1. 读取当前态（拒绝被全书历史淹没）

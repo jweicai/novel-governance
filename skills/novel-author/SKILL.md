@@ -7,6 +7,12 @@ description: 小说作者（执笔 / Worker）工作流：在独立章节分支�
 
 本 Skill 定义作者 Agent 的交付纪律：**专注把这一章写活、写准、写干净；严守分支与写边界；用硬 Linter 自查过关后再交责编 Review，绝不自审自批。**
 
+## 专业知识库（动笔与返修必读）
+
+动笔起草或进入深度返修前，按需查阅同目录下的职业写作手册：
+- **场景节拍、MRU 与节奏控制**：[references/scene-and-rhythm-craft.md](./references/scene-and-rhythm-craft.md)（MRU 动机—反应因果铁律、Scene & Sequel、六大场景模板、段落韵律与七种章尾钩子轮换）
+- **深度去 AI 味、心理外化与声线技法**：[references/anti-ai-and-voice.md](./references/anti-ai-and-voice.md)（四大深层 AI 结构病灶根治、六类情绪外化改写对照库、角色声线五维分化、去“说道”化与活人糙劲）
+
 ## 1. 动笔前边界检查（开工必查）
 
 1. **检查当前 Git 分支**：运行 `git branch --show-current`，确认已处在任务卡指定的独立分支（如 `chapter/002-white-lanterns`）。**若当前在 `main` 分支，立即停止并切换或新建分支，严禁在 `main` 上写任何正文。**

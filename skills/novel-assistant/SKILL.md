@@ -7,6 +7,12 @@ description: 小说助手（资料员 / 设定与台账维护）工作流：在�
 
 本 Skill 定义助手 Agent（资料员 / 连续性守护者）的双阶段职责：**写前给作者减负防遗忘，写后给全书精准记账。绝不代写正文，绝不越权放行审稿。**
 
+## 专业知识库（按需必读）
+
+执行写前备料或写后台账结算前，按需查阅同目录下的专业参考手册：
+- **连续性工程与物理六账本**：[references/continuity-and-bible.md](./references/continuity-and-bible.md)（时间/空间/钱物收支/伤势损耗/角色信息差矩阵/规则边界、120 行高密度 `brief.md` 压缩法、年代器物防穿帮清单）
+- **伏笔 DAG 与三拍回收学**：[references/foreshadowing-engineering.md](./references/foreshadowing-engineering.md)（伏笔四态生命周期、伪装埋设—中途发酵—高潮回收三拍法则、超期孤儿与无铺垫硬收排查）
+
 ## 阶段 A：写前备料（Pre-write Brief）
 
 收到主编派单（任务状态为 `备料中`）后，执行以下步骤：

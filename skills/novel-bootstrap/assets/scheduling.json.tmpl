@@ -4,23 +4,23 @@
     "chief_editor": {
       "skill": "chief-editor",
       "swarm_role": "coordinator",
-      "write_boundary": "00-创作总控.md, tasks/project.json, tasks/scheduling.json, tasks/<ID>/task.json",
+      "write_boundary": "00-创作总控.md, tasks/project.json, tasks/scheduling.json, tasks/<ID>/task.json, memory/chief-editor.md, memory/shared-taste.md",
       "merge_authority": "L1/L2 经责编 PASS + CI 全绿后可合并；L3 严禁代合并，必须等待人类总编审批"
     },
     "assistant": {
       "skill": "novel-assistant",
       "swarm_role": "assistant",
-      "write_boundary": "写前：tasks/<ID>/brief.md, tasks/<ID>/brief_receipt.json；写后：追踪/*.md, tasks/<ID>/sync_receipt.json"
+      "write_boundary": "写前：tasks/<ID>/brief.md, tasks/<ID>/brief_receipt.json；写后：追踪/*.md, tasks/<ID>/sync_receipt.json, memory/assistant.md"
     },
     "author": {
       "skill": "novel-author",
       "swarm_role": "author",
-      "write_boundary": "独立分支上的 正文/第NNN章_xxx.md, tasks/<ID>/author_receipt.json, tasks/<ID>/progress.md"
+      "write_boundary": "独立分支上的 正文/第NNN章_xxx.md, tasks/<ID>/author_receipt.json, tasks/<ID>/progress.md, memory/author.md"
     },
     "editor": {
       "skill": "novel-editor",
       "swarm_role": "editor",
-      "write_boundary": "只读正文与设定/大纲；仅写 tasks/<ID>/review.md, tasks/<ID>/review_receipt.json"
+      "write_boundary": "只读正文与设定/大纲；仅写 tasks/<ID>/review.md, tasks/<ID>/review_receipt.json, memory/editor.md"
     }
   },
   "branch_and_pr_policy": {

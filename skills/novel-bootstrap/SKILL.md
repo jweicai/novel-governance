@@ -41,6 +41,7 @@ description: 初始化“小说编辑部协同写作与审稿制”项目骨架�
 - `assets/change-plan-template.md` → `<workspace>/tasks/L3高风险变更评估模板.md`
 - `assets/github/PULL_REQUEST_TEMPLATE.md` → `<workspace>/.github/PULL_REQUEST_TEMPLATE.md`
 - `assets/github/workflows/novel-ci.yml` → `<workspace>/.github/workflows/novel-ci.yml`
+- `assets/memory/` → `<workspace>/memory/`（初始化 `shared-taste.md`、`chief-editor.md`、`assistant.md`、`author.md`、`editor.md` 五份岗位长期记忆文件）
 - 为已存在且合入 `main` 的历史章节登记基线已完成任务卡（标记 `baseline_imported: true`），并为下一待写章节建好 `待开始` 任务卡。
 
 若需要在未装全局插件的机器/远程会话里也能自动发现四角色 Skill 与专业参考手册，可一并将插件的 `rules/AGENTS.md` 写入 `<workspace>/AGENTS.md`，并将 `chief-editor`、`novel-assistant`、`novel-author`、`novel-editor` 的完整目录（含 `SKILL.md` 与 `references/` 专业知识库）复制至 `<workspace>/.agents/skills/`。

@@ -118,6 +118,7 @@ novel-governance/
     │       ├── github/
     │       │   ├── PULL_REQUEST_TEMPLATE.md    # 章节/设定 PR 模板
     │       │   └── workflows/novel-ci.yml      # PR 自动 Linter + 状态机 CI
+    │       ├── memory/                         # 岗位长期记忆模板（shared-taste + 四岗位各一份，≤150行防膨胀）
     │       └── example-chapter/                # 示范章节任务卡
     ├── chief-editor/                           # 主编（Coordinator）：排期、/swarm 调度、PR 闸门
     │   ├── SKILL.md

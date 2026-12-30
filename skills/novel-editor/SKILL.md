@@ -22,7 +22,7 @@ description: 小说责编（独立审稿人 / Code Reviewer）工作流：像审
    python3 scripts/lint_novel.py --files <章节路径>
    ```
    若存在任何 `ERROR`，直接记录为 **P0** 并可立即打回；
-3. **加载审稿基准**：通读目标章节全文（带行号）以及 `git diff origin/main -- <章节路径>`，对照：
+3. **加载岗位记忆与审稿基准**：先读 `memory/shared-taste.md`（总编审美共识）与 `memory/editor.md`（**作者高频复发病灶表、历史 P0/P1 裁决先例与总编尺度校准**），再通读目标章节全文（带行号）以及 `git diff origin/main -- <章节路径>`，对照：
    - `tasks/<TASK_ID>/brief.md` 与本章细纲
    - `设定/文风与去AI味铁律.md`
    - `设定/世界观与民俗规则.md` 与出场人物角色卡
@@ -88,3 +88,7 @@ description: 小说责编（独立审稿人 / Code Reviewer）工作流：像审
 - 只要 `p0_count > 0` 或 `lint_status != "pass"`，`verdict` **必须**为 `"REQUEST_CHANGES"`；
 - 只有 `p0_count == 0` 且 `lint_status == "pass"` 且四维均无硬伤，才允许给出 `"PASS"`；
 - **严禁直接编辑 `正文/*.md` 文件**——审稿人只做评审裁决，正文修改权始终归属作者分支。
+
+## 5. 审结后沉淀审稿记忆（校准尺度）
+
+每次给出最终 `PASS`（或记录重要争议裁决）后，将作者本轮暴露的**高频复发病灶**与**历史 P0/P1 裁决先例**提炼 1–2 条写入 `memory/editor.md`（保持 ≤ 150 行），确保跨章审稿标准连贯、不重复漏检同类问题。

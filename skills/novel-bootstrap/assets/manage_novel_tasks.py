@@ -48,6 +48,7 @@ DEFAULT_CONFIG = {
     'max_task_json_bytes': 16384,
     'max_progress_bytes': 25600,
     'max_overview_lines': 200,
+    'max_memory_lines': 150,
 }
 
 
@@ -219,6 +220,16 @@ def validate(tasks, config):
         line_count = len(overview_path.read_text(encoding='utf-8').splitlines())
         if line_count > max_overview_lines:
             warnings.append(f'00-创作总控.md 当前 {line_count} 行，超过建议上限 {max_overview_lines} 行，建议滚存旧卷记录至 logs/')
+
+    memory_dir = ROOT / 'memory'
+    max_memory_lines = config.get('max_memory_lines', 150)
+    if memory_dir.exists():
+        for mem_file in sorted(memory_dir.glob('*.md')):
+            m_lines = len(mem_file.read_text(encoding='utf-8').splitlines())
+            if m_lines > max_memory_lines:
+                warnings.append(
+                    f'{mem_file.relative_to(ROOT)} 当前 {m_lines} 行，超过岗位记忆上限 {max_memory_lines} 行，请合并提纯或归档至 logs/memory-archive/'
+                )
 
     return warnings
 

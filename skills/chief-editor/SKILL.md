@@ -15,12 +15,13 @@ description: 小说主编（Coordinator / 总控与 PR 合并闸门）工作流�
 
 ## 核心工作流
 
-### 1. 读取当前态（拒绝被全书历史淹没）
+### 1. 读取当前态与岗位记忆（拒绝被全书历史淹没）
 
-进入主编视角时，按顺序只读当前态：
+进入主编视角时，按顺序只读当前态与记忆：
 1. `00-创作总控.md`（当前卷/当前章进度与生效红线）
-2. `tasks/README.md`、`tasks/project.json`、`tasks/scheduling.json`
-3. 仅深入读取状态为 `待审稿`、`待终审合并` 或 `阻塞` 的任务卡 `task.json`、`progress.md` 与最新回执
+2. `memory/shared-taste.md`（人类总编审美与共识）与 `memory/chief-editor.md`（近期节奏波形与返修经验）
+3. `tasks/README.md`、`tasks/project.json`、`tasks/scheduling.json`
+4. 仅深入读取状态为 `待审稿`、`待终审合并` 或 `阻塞` 的任务卡 `task.json`、`progress.md` 与最新回执
 
 不要把已合入的大量历史章节全文和旧 `progress.md` 一次性塞进上下文。
 
@@ -77,7 +78,8 @@ description: 小说主编（Coordinator / 总控与 PR 合并闸门）工作流�
      - 核验 `change-plan.md`（含伏笔连锁排查与回退方案）与独立核查证据齐全；
      - **一律停在 `待终审合并`，向人类总编汇报 PR 链接与风险摘要，严禁越权代签或自行合并**。获人类显式批准并合入后，登记 `human_approved_by` 再置为 `已合入`。
 
-### 5. 防膨胀与总控同步
+### 5. 岗位记忆提纯、防膨胀与总控同步
 
-- 每次关键状态变化后运行 `python3 scripts/manage_novel_tasks.py` 刷新 `tasks/README.md` 与单卡 `README.md`。
+- **收工沉淀记忆**：每章定稿合入 `main` 后（或人类总编给出重要批注/审美拍板后），主编更新 `memory/chief-editor.md`（记录本章节奏波形、返修轮次与卡点经验，表格只保留最近 8–10 章），并将人类总编的长期审美偏好提炼至 `memory/shared-taste.md`。各记忆文件严格 ≤ 150 行，超出先合并去重或滚存至 `logs/memory-archive/`。
+- 每次关键状态变化后运行 `python3 scripts/manage_novel_tasks.py` 刷新 `tasks/README.md` 与单卡 `README.md`（同时自动校验所有 `memory/*.md` 不超行数上限）。
 - 若 `00-创作总控.md` 超过 200 行，将已完结卷的里程碑播报滚存至 `logs/YYYY-MM.md`，总控只保留当前卷与最近动态。

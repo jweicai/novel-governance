@@ -17,7 +17,8 @@ description: 小说作者（执笔 / Worker）工作流：在独立章节分支�
 
 1. **检查当前 Git 分支**：运行 `git branch --show-current`，确认已处在任务卡指定的独立分支（如 `chapter/002-white-lanterns`）。**若当前在 `main` 分支，立即停止并切换或新建分支，严禁在 `main` 上写任何正文。**
 2. **核对写边界**：只写任务卡 `change_boundary` 允许的正文文件（如 `正文/第NNN章_xxx.md`）以及本任务目录下 `author_receipt.json` / `progress.md`。**严禁私自改写 `大纲/总纲.md`、`卷纲`、`设定/` 或已合入的旧章节。** 若写到一半发现细纲或设定有硬冲突，立刻停止并向主编报 `blocked`，切勿自行魔改设定。
-3. **精读必读输入**：
+3. **精读岗位记忆与必读输入**：
+   - `memory/shared-taste.md`（人类总编审美偏好与全书雷区）与 `memory/author.md`（**个人高频错题本、已写顺手的角色声线锚点与手感备忘**，动笔前扫一遍绝不二犯）
    - `tasks/<TASK_ID>/brief.md`（助手打包的写前资料包）
    - `设定/文风与去AI味铁律.md`（全书文风铁律，每条入脑）
    - 本章细纲与上章结尾 30 行（拿准叙事语感与呼吸节奏）
@@ -74,3 +75,7 @@ python3 scripts/lint_novel.py --files 正文/第NNN章_xxx.md
   "next_action": "请主编派发独立责编 editor 进行审稿 Review"
 }
 ```
+
+## 6. 过审/返修后更新个人错题本（记忆进化）
+
+每轮返修收口或本章拿到责编 `PASS` 后，从本轮 `lint_novel.py` 报错、`review.md` 的 P0 意见以及获得肯定的段落中，提炼 1–3 条高密度经验写入 `memory/author.md`（更新高频错题本、已写顺手的角色声线锚点与手感样本；严禁记流水账，保持 ≤ 150 行），让后续新开的 `/swarm` 作者直接继承这份“肌肉记忆”。
